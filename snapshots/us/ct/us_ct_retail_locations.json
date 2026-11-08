@@ -948,22 +948,6 @@
   },
   {
     "type": "Hybrid Retailer",
-    "business": "CONNECTICUT RETAIL SOLUTIONS II, LLC",
-    "dba": "AYR CANNABIS",
-    "license": "AMHF.0008275",
-    "street": "185 Spencer Street",
-    "city": "Manchester",
-    "zipcode": "06040",
-    "location": {
-      "type": "Point",
-      "coordinates": [
-        -72.56875,
-        41.76731
-      ]
-    }
-  },
-  {
-    "type": "Hybrid Retailer",
     "business": "SOUTHERN CT WELLNESS AND HEALING LLC",
     "dba": "SOUTHERN CT WELLNESS AND HEALING LLC",
     "license": "AMHF.0008277",
