@@ -60,6 +60,18 @@
     }
   },
   {
+    "application_license_number": "ACDS.0001147",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "General Lottery Selection",
+    "initial_application_type": "General Lottery",
+    "how_selected": "General Lottery",
+    "name": "RISE ON THE ROAD, LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990652\u0026GUID=661C1C72-589D-4491-A347-34F847FF0D79"
+    }
+  },
+  {
     "application_license_number": "ACDS.0001177",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -840,18 +852,6 @@
     }
   },
   {
-    "application_license_number": "ACDS.0001147",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "General Lottery Selection",
-    "initial_application_type": "General Lottery",
-    "how_selected": "General Lottery",
-    "name": "RISE ON THE ROAD, LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990652\u0026GUID=661C1C72-589D-4491-A347-34F847FF0D79"
-    }
-  },
-  {
     "application_license_number": "ACFB.0000056",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -1080,18 +1080,6 @@
     }
   },
   {
-    "application_license_number": "ACRE.0015685",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "Equity Joint Venture",
-    "how_selected": "Equity Joint Venture",
-    "name": "CONNECTIBUDS EJV 1 LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001636\u0026GUID=CF83534B-5322-40F2-862C-64F5369941A5"
-    }
-  },
-  {
     "application_license_number": "ACRE.0015686",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -1274,7 +1262,7 @@
   {
     "application_license_number": "AMHF.0008272",
     "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
+    "status_reason": "ONLINE RENEWAL SUBMITTED",
     "sec_review_status": "Not Applicable",
     "initial_application_type": "Conversion - Medical",
     "how_selected": "Conversion - Medical",

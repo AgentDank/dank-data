@@ -353,22 +353,6 @@
   },
   {
     "type": "Adult-Use Cannabis Only",
-    "business": "CONNECTIBUDS EJV 1 LLC",
-    "dba": "HI PEOPLE CANNABIS MARKET",
-    "license": "ACRE.0015685",
-    "street": "306 Market Street",
-    "city": "Hartford",
-    "zipcode": "06120",
-    "location": {
-      "type": "Point",
-      "coordinates": [
-        -72.6707,
-        41.77189
-      ]
-    }
-  },
-  {
-    "type": "Adult-Use Cannabis Only",
     "business": "CONNECTIBUDS EJV 2 LLC",
     "dba": "HI PEOPLE CANNABIS MARKET",
     "license": "ACRE.0015686",
@@ -1259,6 +1243,22 @@
       "coordinates": [
         -72.99759,
         41.53543
+      ]
+    }
+  },
+  {
+    "type": "Hybrid Retailer",
+    "business": "CONNECTIBUDS EJV 1 LLC",
+    "dba": "HI PEOPLE CANNABIS MARKET",
+    "license": "AMHF.0008302",
+    "street": "306 Market Street",
+    "city": "Hartford",
+    "zipcode": "06120",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -72.6707,
+        41.77189
       ]
     }
   },
