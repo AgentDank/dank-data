@@ -418,5 +418,25 @@
     "edible_products_tax": "314400",
     "other_cannabis_tax": "1115189",
     "total_tax": "3359433"
+  },
+  {
+    "period_end_date": "2026-07-01T00:00:00.000",
+    "month": "July",
+    "year": "2026",
+    "fiscal_year": "FY2026-27",
+    "plant_material_tax": "2034213",
+    "edible_products_tax": "337900",
+    "other_cannabis_tax": "1226569",
+    "total_tax": "3598683"
+  },
+  {
+    "period_end_date": "2026-08-01T00:00:00.000",
+    "month": "August",
+    "year": "2026",
+    "fiscal_year": "FY2026-27",
+    "plant_material_tax": "2043350",
+    "edible_products_tax": "328853",
+    "other_cannabis_tax": "1236112",
+    "total_tax": "3608315"
   }
 ]

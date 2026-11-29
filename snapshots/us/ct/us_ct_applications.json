@@ -168,18 +168,6 @@
     }
   },
   {
-    "application_license_number": "ACRE.0003242",
-    "application_credential_status": "ACTIVE",
-    "status_reason": "NONE",
-    "sec_review_status": "General Lottery Selection",
-    "initial_application_type": "SEC Lottery",
-    "how_selected": "General Lottery",
-    "name": "ALPHA CT 1 LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8997938\u0026GUID=B1788AC9-00E4-46D8-8164-345FCFE3EF15"
-    }
-  },
-  {
     "application_license_number": "ACRE.0004289",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -189,18 +177,6 @@
     "name": "CHILLAX LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=6013312\u0026GUID=3EFA6BCB-C854-40BD-A789-1F8CCA2458CF"
-    }
-  },
-  {
-    "application_license_number": "ACRE.0004665",
-    "application_credential_status": "ACTIVE",
-    "status_reason": "NONE",
-    "sec_review_status": "General Lottery Selection",
-    "initial_application_type": "SEC Lottery",
-    "how_selected": "General Lottery",
-    "name": "SHANGRI-LA CT INC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8998001\u0026GUID=533AD7C4-C57A-4D6C-8372-9B998736D193"
     }
   },
   {
@@ -228,18 +204,6 @@
     }
   },
   {
-    "application_license_number": "ACRE.0011824",
-    "application_credential_status": "ACTIVE",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "SEC Lottery",
-    "how_selected": "SEC Lottery",
-    "name": "ALPHA CT 5 LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=6013355\u0026GUID=4AD6F459-0BA7-49DD-BCC4-4B8B7C7314AB"
-    }
-  },
-  {
     "application_license_number": "ACRE.0013138",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -252,6 +216,18 @@
     }
   },
   {
+    "application_license_number": "ACRE.0014886",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "General Lottery Selection",
+    "initial_application_type": "General Lottery",
+    "how_selected": "General Lottery",
+    "name": "Hydra East, LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8998112\u0026GUID=20CD1F83-6F33-466A-A0EA-E32128E00A41"
+    }
+  },
+  {
     "application_license_number": "ACRE.0014925",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -261,6 +237,18 @@
     "name": "UMN EQUITY JOINT VENTURE LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=6013376\u0026GUID=340C90D7-F061-4C24-8DCE-4200A86D46A9"
+    }
+  },
+  {
+    "application_license_number": "ACRE.0015652",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "Approved - Full Fee Required",
+    "initial_application_type": "Equity Joint Venture",
+    "how_selected": "Equity Joint Venture",
+    "name": "NUTMEG HARTFORD JV LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=6058205\u0026GUID=4C6A15D9-51DC-4DA5-BC09-E4FEC8A44E1F"
     }
   },
   {
@@ -504,6 +492,18 @@
     }
   },
   {
+    "application_license_number": "AMHF.0008264",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "Not Applicable",
+    "initial_application_type": "Conversion - Medical",
+    "how_selected": "Conversion - Medical",
+    "name": "C-3 VENTURES LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001286\u0026GUID=936F4FC6-B5CE-48A9-84A8-A0480A058300"
+    }
+  },
+  {
     "application_license_number": "AMHF.0008265",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -537,6 +537,18 @@
     "name": "CURALEAF GROTON LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001596\u0026GUID=B282B16F-306D-4E86-BB1C-A92EE72CF05A"
+    }
+  },
+  {
+    "application_license_number": "AMHF.0008272",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "Not Applicable",
+    "initial_application_type": "Conversion - Medical",
+    "how_selected": "Conversion - Medical",
+    "name": "CURALEAF MILFORD INC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001684\u0026GUID=714B6873-0D76-4411-8EF6-C9FF801C0BB6"
     }
   },
   {
@@ -1056,30 +1068,6 @@
     }
   },
   {
-    "application_license_number": "ACRE.0014886",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "General Lottery Selection",
-    "initial_application_type": "General Lottery",
-    "how_selected": "General Lottery",
-    "name": "Hydra East, LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8998112\u0026GUID=20CD1F83-6F33-466A-A0EA-E32128E00A41"
-    }
-  },
-  {
-    "application_license_number": "ACRE.0015652",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "Equity Joint Venture",
-    "how_selected": "Equity Joint Venture",
-    "name": "NUTMEG HARTFORD JV LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=6058205\u0026GUID=4C6A15D9-51DC-4DA5-BC09-E4FEC8A44E1F"
-    }
-  },
-  {
     "application_license_number": "ACRE.0015686",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -1236,18 +1224,6 @@
     }
   },
   {
-    "application_license_number": "AMHF.0008264",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "ONLINE RENEWAL SUBMITTED",
-    "sec_review_status": "Not Applicable",
-    "initial_application_type": "Conversion - Medical",
-    "how_selected": "Conversion - Medical",
-    "name": "C-3 VENTURES LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001286\u0026GUID=936F4FC6-B5CE-48A9-84A8-A0480A058300"
-    }
-  },
-  {
     "application_license_number": "AMHF.0008269",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -1257,18 +1233,6 @@
     "name": "SWEETSPOT WEST HARTFORD LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001564\u0026GUID=4069A186-A44E-4390-8428-D3EB2E5BAC41"
-    }
-  },
-  {
-    "application_license_number": "AMHF.0008272",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "ONLINE RENEWAL SUBMITTED",
-    "sec_review_status": "Not Applicable",
-    "initial_application_type": "Conversion - Medical",
-    "how_selected": "Conversion - Medical",
-    "name": "CURALEAF MILFORD INC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001684\u0026GUID=714B6873-0D76-4411-8EF6-C9FF801C0BB6"
     }
   },
   {
@@ -1310,7 +1274,7 @@
   {
     "application_license_number": "AMHF.0008287",
     "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
+    "status_reason": "ONLINE RENEWAL SUBMITTED",
     "sec_review_status": "Not Applicable",
     "initial_application_type": "Conversion - Medical",
     "how_selected": "Conversion - Medical",

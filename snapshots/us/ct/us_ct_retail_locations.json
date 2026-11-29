@@ -17,22 +17,6 @@
   },
   {
     "type": "Adult-Use Cannabis Only",
-    "business": "ALPHA CT 1 LLC",
-    "dba": "SHANGRI-LA",
-    "license": "ACRE.0003242",
-    "street": "359 NEW BRITAIN AVE",
-    "city": "PLAINVILLE",
-    "zipcode": "06062-2013",
-    "location": {
-      "type": "Point",
-      "coordinates": [
-        -72.83792,
-        41.6744
-      ]
-    }
-  },
-  {
-    "type": "Adult-Use Cannabis Only",
     "business": "CHILLAX LLC",
     "dba": "THE LIV",
     "license": "ACRE.0004289",
@@ -44,22 +28,6 @@
       "coordinates": [
         -71.87378,
         41.92515
-      ]
-    }
-  },
-  {
-    "type": "Adult-Use Cannabis Only",
-    "business": "SHANGRI-LA CT INC",
-    "dba": "SHANGRI-LA CT INC",
-    "license": "ACRE.0004665",
-    "street": "75 CONNECTICUT AVE",
-    "city": "NORWALK",
-    "zipcode": "06850-3528",
-    "location": {
-      "type": "Point",
-      "coordinates": [
-        -73.4253,
-        41.10647
       ]
     }
   },
@@ -124,22 +92,6 @@
       "coordinates": [
         -72.64309,
         41.75751
-      ]
-    }
-  },
-  {
-    "type": "Adult-Use Cannabis Only",
-    "business": "ALPHA CT 5 LLC",
-    "dba": "SHANGRI-LA",
-    "license": "ACRE.0011824",
-    "street": "430 Main Avenue",
-    "city": "Norwalk",
-    "zipcode": "06851",
-    "location": {
-      "type": "Point",
-      "coordinates": [
-        -73.42594,
-        41.14778
       ]
     }
   },
@@ -1263,21 +1215,69 @@
     }
   },
   {
+    "type": "Hybrid Retailer",
+    "business": "ALPHA CT 1 LLC",
+    "dba": "SHANGRI-LA",
+    "license": "AMHF.0008303",
+    "street": "359 NEW BRITAIN AVE",
+    "city": "PLAINVILLE",
+    "zipcode": "06062-2013",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -72.83792,
+        41.6744
+      ]
+    }
+  },
+  {
+    "type": "Hybrid Retailer",
+    "business": "SHANGRI-LA CT INC",
+    "dba": "SHANGRI-LA CT INC",
+    "license": "AMHF.0008304",
+    "street": "75 CONNECTICUT AVE",
+    "city": "NORWALK",
+    "zipcode": "06850-3528",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.4253,
+        41.10647
+      ]
+    }
+  },
+  {
+    "type": "Hybrid Retailer",
+    "business": "ALPHA CT 5 LLC",
+    "dba": "SHANGRI-LA",
+    "license": "AMHF.0008305",
+    "street": "430 Main Avenue",
+    "city": "Norwalk",
+    "zipcode": "06851",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.42594,
+        41.14778
+      ]
+    }
+  },
+  {
     "type": "Medical Marijuana Only",
     "business": "BLUEPOINT WELLNESS OF WESTPORT LLC",
     "dba": "BLUEPOINT WELLNESS OF WESTPORT LLC",
     "license": "MMDF.0000029",
-    "street": "1460 POST RD E",
+    "street": "345 POST RD W",
     "city": "WESTPORT",
-    "zipcode": "06880-5500",
+    "zipcode": "06880-4701",
     "website": {
       "url": "https://www.bluepointwellnessct.com/order/westport/"
     },
     "location": {
       "type": "Point",
       "coordinates": [
-        -73.31338,
-        41.13852
+        -73.37756,
+        41.12953
       ]
     }
   }
