@@ -305,22 +305,6 @@
   },
   {
     "type": "Adult-Use Cannabis Only",
-    "business": "CONNECTIBUDS EJV 2 LLC",
-    "dba": "HI PEOPLE CANNABIS MARKET",
-    "license": "ACRE.0015686",
-    "street": "90 Pershing Drive",
-    "city": "Derby",
-    "zipcode": "06418",
-    "location": {
-      "type": "Point",
-      "coordinates": [
-        -73.0846,
-        41.3278
-      ]
-    }
-  },
-  {
-    "type": "Adult-Use Cannabis Only",
     "business": "GREEN ACRES CT ONE, LLC",
     "dba": "420 WAREHOUSE CANNABIS STORE, LLC",
     "license": "ACRE.0015689",
@@ -1259,6 +1243,22 @@
       "coordinates": [
         -73.42594,
         41.14778
+      ]
+    }
+  },
+  {
+    "type": "Hybrid Retailer",
+    "business": "CONNECTIBUDS EJV 2 LLC",
+    "dba": "HI PEOPLE CANNABIS MARKET",
+    "license": "AMHF.0008306",
+    "street": "90 Pershing Drive",
+    "city": "Derby",
+    "zipcode": "06418",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.0846,
+        41.3278
       ]
     }
   },
