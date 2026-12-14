@@ -1,5 +1,17 @@
 [
   {
+    "application_license_number": "ACCE.0000016",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "Approved",
+    "initial_application_type": "DIA Cultivator",
+    "how_selected": "DIA Cultivator",
+    "name": "SHANGRI-LA FARMS CT CORP.",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=5874779\u0026GUID=999348FE-6CBD-47ED-88BC-880B964CF476"
+    }
+  },
+  {
     "application_license_number": "ACCE.0000028",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -48,6 +60,18 @@
     }
   },
   {
+    "application_license_number": "ACDS.0000918",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "General Lottery Selection",
+    "initial_application_type": "SEC Lottery",
+    "how_selected": "General Lottery",
+    "name": "SLAP ASH DELIVERY LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990610\u0026GUID=2CB2381D-91F0-40E9-BEFF-D7B83AB1C54B"
+    }
+  },
+  {
     "application_license_number": "ACDS.0000953",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -69,30 +93,6 @@
     "name": "RISE ON THE ROAD, LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990652\u0026GUID=661C1C72-589D-4491-A347-34F847FF0D79"
-    }
-  },
-  {
-    "application_license_number": "ACDS.0001177",
-    "application_credential_status": "ACTIVE",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "SEC Lottery",
-    "how_selected": "SEC Lottery",
-    "name": "LETS GROW HARTFORD LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990638\u0026GUID=E01A08D3-2BDF-4D1C-AEFB-A9DE2EE4FD1A"
-    }
-  },
-  {
-    "application_license_number": "ACDS.0001203",
-    "application_credential_status": "ACTIVE",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "SEC Lottery",
-    "how_selected": "SEC Lottery",
-    "name": "LETS GROW HARTFORD LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=6013136\u0026GUID=7BFEBBCF-93B1-4B26-A5FF-464AAAED1B6B"
     }
   },
   {
@@ -816,18 +816,6 @@
     }
   },
   {
-    "application_license_number": "ACCE.0000016",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "DIA Cultivator",
-    "how_selected": "DIA Cultivator",
-    "name": "SHANGRI-LA FARMS CT CORP.",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=5874779\u0026GUID=999348FE-6CBD-47ED-88BC-880B964CF476"
-    }
-  },
-  {
     "application_license_number": "ACCE.0000018",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -840,18 +828,6 @@
     }
   },
   {
-    "application_license_number": "ACDS.0000918",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "General Lottery Selection",
-    "initial_application_type": "SEC Lottery",
-    "how_selected": "General Lottery",
-    "name": "SLAP ASH DELIVERY LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990610\u0026GUID=2CB2381D-91F0-40E9-BEFF-D7B83AB1C54B"
-    }
-  },
-  {
     "application_license_number": "ACDS.0001062",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -861,6 +837,30 @@
     "name": "GREEN CAB 2 LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990529\u0026GUID=2C1FD4E4-520F-416D-A0AC-301A59208871"
+    }
+  },
+  {
+    "application_license_number": "ACDS.0001177",
+    "application_credential_status": "ACTIVE IN RENEWAL",
+    "status_reason": "NONE",
+    "sec_review_status": "Approved",
+    "initial_application_type": "SEC Lottery",
+    "how_selected": "SEC Lottery",
+    "name": "LETS GROW HARTFORD LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990638\u0026GUID=E01A08D3-2BDF-4D1C-AEFB-A9DE2EE4FD1A"
+    }
+  },
+  {
+    "application_license_number": "ACDS.0001203",
+    "application_credential_status": "ACTIVE IN RENEWAL",
+    "status_reason": "NONE",
+    "sec_review_status": "Approved",
+    "initial_application_type": "SEC Lottery",
+    "how_selected": "SEC Lottery",
+    "name": "LETS GROW HARTFORD LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=6013136\u0026GUID=7BFEBBCF-93B1-4B26-A5FF-464AAAED1B6B"
     }
   },
   {
@@ -1065,18 +1065,6 @@
     "name": "DEBBIE'S DISPENSARY LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8998084\u0026GUID=E2D87C3B-2CE6-4205-BF80-FA58A62225BA"
-    }
-  },
-  {
-    "application_license_number": "ACRE.0015686",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "Equity Joint Venture",
-    "how_selected": "Equity Joint Venture",
-    "name": "CONNECTIBUDS EJV 2 LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8998007\u0026GUID=E29C0527-B706-439D-B928-79631FCCA0EC"
     }
   },
   {

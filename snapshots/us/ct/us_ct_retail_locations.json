@@ -404,14 +404,14 @@
     "business": "CHILLAX LLC",
     "dba": "THE LIV",
     "license": "AMHF.0002942",
-    "street": "2661 Berlin Turnpike",
-    "city": "Newington",
-    "zipcode": "06111",
+    "street": "1768 STORRS RD",
+    "city": "STORRS MANSFIELD",
+    "zipcode": "06268-1207",
     "location": {
       "type": "Point",
       "coordinates": [
-        -72.71405,
-        41.67801
+        -72.27612,
+        41.8307
       ]
     }
   },

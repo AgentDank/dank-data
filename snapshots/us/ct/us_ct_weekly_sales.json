@@ -2616,5 +2616,60 @@
     "total_products_sold": "216661.00",
     "adult_use_cannabis_average_product_price": "26.17",
     "medical_marijuana_average_product_price": "29.95"
+  },
+  {
+    "unnamed_column": "2026-11-07T00:00:00.000",
+    "adult_use": "4636918.68",
+    "medical": "1162680.77",
+    "total": "5799599.45",
+    "adult_use_products_sold": "174705.00",
+    "medical_products_sold": "37303.00",
+    "total_products_sold": "212008.00",
+    "adult_use_cannabis_average_product_price": "26.54",
+    "medical_marijuana_average_product_price": "31.18"
+  },
+  {
+    "unnamed_column": "2026-11-14T00:00:00.000",
+    "adult_use": "4682670.43",
+    "medical": "1149392.14",
+    "total": "5832062.57",
+    "adult_use_products_sold": "175345.00",
+    "medical_products_sold": "37435.00",
+    "total_products_sold": "212780.00",
+    "adult_use_cannabis_average_product_price": "26.68",
+    "medical_marijuana_average_product_price": "30.59"
+  },
+  {
+    "unnamed_column": "2026-11-21T00:00:00.000",
+    "adult_use": "4684202.54",
+    "medical": "1172954.08",
+    "total": "5857156.62",
+    "adult_use_products_sold": "174889.00",
+    "medical_products_sold": "38330.00",
+    "total_products_sold": "213219.00",
+    "adult_use_cannabis_average_product_price": "26.83",
+    "medical_marijuana_average_product_price": "30.64"
+  },
+  {
+    "unnamed_column": "2026-11-28T00:00:00.000",
+    "adult_use": "5027356.16",
+    "medical": "1251845.52",
+    "total": "6279201.68",
+    "adult_use_products_sold": "196837.00",
+    "medical_products_sold": "42188.00",
+    "total_products_sold": "239025.00",
+    "adult_use_cannabis_average_product_price": "25.44",
+    "medical_marijuana_average_product_price": "29.39"
+  },
+  {
+    "unnamed_column": "2026-11-30T00:00:00.000",
+    "adult_use": "1131718.59",
+    "medical": "385266.78",
+    "total": "1516985.37",
+    "adult_use_products_sold": "42813.00",
+    "medical_products_sold": "13027.00",
+    "total_products_sold": "55840.00",
+    "adult_use_cannabis_average_product_price": "26.40",
+    "medical_marijuana_average_product_price": "29.40"
   }
 ]
