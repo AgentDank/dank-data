@@ -84,6 +84,18 @@
     }
   },
   {
+    "application_license_number": "ACDS.0001062",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "Approved - Full Fee Required",
+    "initial_application_type": "SEC Lottery",
+    "how_selected": "SEC Lottery",
+    "name": "GREEN CAB 2 LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990529\u0026GUID=2C1FD4E4-520F-416D-A0AC-301A59208871"
+    }
+  },
+  {
     "application_license_number": "ACDS.0001147",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -360,6 +372,18 @@
     }
   },
   {
+    "application_license_number": "AMHF.0008235",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "Approved - Full Fee Required",
+    "initial_application_type": "Equity Joint Venture",
+    "how_selected": "Equity Joint Venture",
+    "name": "EJ VENTURES 2 LLC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8998032\u0026GUID=4FEC4015-F06D-4621-8C3A-9FFC85506DC8"
+    }
+  },
+  {
     "application_license_number": "AMHF.0008247",
     "application_credential_status": "ACTIVE",
     "status_reason": "NONE",
@@ -417,6 +441,18 @@
     "name": "CT BGP, LLC",
     "documents": {
       "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001531\u0026GUID=3DD0A7BA-F947-4626-A0AE-F622ABEC5169"
+    }
+  },
+  {
+    "application_license_number": "AMHF.0008252",
+    "application_credential_status": "ACTIVE",
+    "status_reason": "NONE",
+    "sec_review_status": "Not Applicable",
+    "initial_application_type": "Conversion - Medical",
+    "how_selected": "Conversion - Medical",
+    "name": "AFFINITY HEALTH \u0026 WELLNESS INC",
+    "documents": {
+      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001581\u0026GUID=53AFFFA6-6E04-4799-92DB-A7609C77B810"
     }
   },
   {
@@ -828,18 +864,6 @@
     }
   },
   {
-    "application_license_number": "ACDS.0001062",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved - Full Fee Required",
-    "initial_application_type": "SEC Lottery",
-    "how_selected": "SEC Lottery",
-    "name": "GREEN CAB 2 LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8990529\u0026GUID=2C1FD4E4-520F-416D-A0AC-301A59208871"
-    }
-  },
-  {
     "application_license_number": "ACDS.0001177",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -998,7 +1022,7 @@
   {
     "application_license_number": "ACPM.0000223",
     "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
+    "status_reason": "ONLINE RENEWAL SUBMITTED",
     "sec_review_status": "Approved",
     "initial_application_type": "SEC Lottery",
     "how_selected": "SEC Lottery",
@@ -1022,7 +1046,7 @@
   {
     "application_license_number": "ACPM.0000671",
     "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
+    "status_reason": "ONLINE RENEWAL SUBMITTED",
     "sec_review_status": "General Lottery Selection",
     "initial_application_type": "SEC Lottery",
     "how_selected": "General Lottery",
@@ -1164,30 +1188,6 @@
     }
   },
   {
-    "application_license_number": "AMHF.0008235",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "Approved",
-    "initial_application_type": "Equity Joint Venture",
-    "how_selected": "Equity Joint Venture",
-    "name": "EJ VENTURES 2 LLC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=8998032\u0026GUID=4FEC4015-F06D-4621-8C3A-9FFC85506DC8"
-    }
-  },
-  {
-    "application_license_number": "AMHF.0008252",
-    "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
-    "sec_review_status": "Not Applicable",
-    "initial_application_type": "Conversion - Medical",
-    "how_selected": "Conversion - Medical",
-    "name": "AFFINITY HEALTH \u0026 WELLNESS INC",
-    "documents": {
-      "url": "https://elicense.ct.gov/lookup/ViewPublicLookupDocument.aspx?DocumentIdnt=9001581\u0026GUID=53AFFFA6-6E04-4799-92DB-A7609C77B810"
-    }
-  },
-  {
     "application_license_number": "AMHF.0008259",
     "application_credential_status": "ACTIVE IN RENEWAL",
     "status_reason": "NONE",
@@ -1226,7 +1226,7 @@
   {
     "application_license_number": "AMHF.0008277",
     "application_credential_status": "ACTIVE IN RENEWAL",
-    "status_reason": "NONE",
+    "status_reason": "ONLINE RENEWAL SUBMITTED",
     "sec_review_status": "Not Applicable",
     "initial_application_type": "Conversion - Medical",
     "how_selected": "Conversion - Medical",

@@ -4,9 +4,9 @@
     "us/ct": {
       "description": "Cannabis brand registry, applications, credentials, lottery, retail locations, tax, weekly sales, and zoning.",
       "duckdb_url": "https://raw.githubusercontent.com/AgentDank/dank-data/main/snapshots/us/ct/dank-data.duckdb.zst",
-      "sha256": "e411c8b241f70389f59f50cc1f18f03be632c3ed2e24424deb9ff77c0abc4ef7",
+      "sha256": "0e31cfca81a20eef9e78b50b1263ad3e31a88944be9a063f9e190ad4ddfe7abf",
       "title": "United States — Connecticut",
-      "updated_at": "2026-12-14T03:50:03Z"
+      "updated_at": "2026-12-20T17:22:28Z"
     }
   }
 }

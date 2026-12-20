@@ -18,7 +18,7 @@
   {
     "type": "Adult-Use Cannabis Only",
     "business": "CHILLAX LLC",
-    "dba": "THE LIV",
+    "dba": "NATURE MEDICINES",
     "license": "ACRE.0004289",
     "street": "97 Providence Pike",
     "city": "Putnam",
@@ -209,22 +209,6 @@
   },
   {
     "type": "Adult-Use Cannabis Only",
-    "business": "NUTMEG WILLINGTON JV LLC",
-    "dba": "HIGHER COLLECTIVE",
-    "license": "ACRE.0015656",
-    "street": "11 Phelps Way",
-    "city": "Willington",
-    "zipcode": "06279",
-    "location": {
-      "type": "Point",
-      "coordinates": [
-        -72.30282,
-        41.87959
-      ]
-    }
-  },
-  {
-    "type": "Adult-Use Cannabis Only",
     "business": "NUTMEG NEW LONDON JV LLC",
     "dba": "HIGHER COLLECTIVE",
     "license": "ACRE.0015657",
@@ -402,7 +386,7 @@
   {
     "type": "Hybrid Retailer",
     "business": "CHILLAX LLC",
-    "dba": "THE LIV",
+    "dba": "NATURE MEDICINES",
     "license": "AMHF.0002942",
     "street": "1768 STORRS RD",
     "city": "STORRS MANSFIELD",
